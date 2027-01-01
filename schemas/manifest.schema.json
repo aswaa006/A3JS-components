@@ -19,7 +19,7 @@
   "properties": {
     "kind": {
       "type": "string",
-      "const": "img2threejs.component-manifest"
+      "enum": ["a3js.component-manifest", "img2threejs.component-manifest"]
     },
     "id": {
       "type": "string",

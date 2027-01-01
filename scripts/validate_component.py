@@ -39,7 +39,7 @@ def validate_manifest(manifest_path: Path, allow_existing_id: bool = False) -> d
         if req not in manifest:
             raise ComponentValidationError(f"Missing required manifest field: {req}")
 
-    if manifest["kind"] != "img2threejs.component-manifest":
+    if manifest["kind"] not in ("a3js.component-manifest", "img2threejs.component-manifest"):
         raise ComponentValidationError(f"Invalid manifest kind: {manifest['kind']!r}")
     if not ID_RE.match(manifest["id"]):
         raise ComponentValidationError(f"Invalid component id: {manifest['id']!r}")

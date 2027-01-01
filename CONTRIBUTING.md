@@ -1,6 +1,6 @@
-# Contributing to img2threejs-components
+# Contributing to A3JS-components (`@a3js/components`)
 
-Thank you for contributing reusable procedural Three.js components to the **img2threejs** community library!
+Thank you for contributing reusable procedural Three.js components to the **A3JS** community library!
 
 ## Contribution Workflow
 

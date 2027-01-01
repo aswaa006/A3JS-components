@@ -1,9 +1,13 @@
 {
-  "name": "@img2threejs/components",
+  "name": "@a3js/components",
   "version": "1.0.0",
-  "description": "Official reusable procedural Three.js component library for img2threejs.",
+  "description": "Official reusable procedural Three.js component library for the A3JS ecosystem.",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aswaa006/A3JS-components.git"
+  },
   "exports": {
     "./registry": "./registry/registry.json",
     "./schema": "./schemas/manifest.schema.json"
