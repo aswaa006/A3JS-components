@@ -1,0 +1,500 @@
+{
+  "kind": "img2threejs.component-registry",
+  "version": 1,
+  "components": [
+    {
+      "id": "ac-unit",
+      "name": "\ufeff# Split Air Conditioner",
+      "category": "appliances",
+      "description": "Wall-mounted split AC indoor unit",
+      "entrypoint": "src/appliances/ac-unit/index.ts",
+      "factory": "src/appliances/ac-unit/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "ceiling-fan",
+      "name": "\ufeff# Three-Blade Ceiling Fan",
+      "category": "appliances",
+      "description": "Dark brown/matte-black 3-blade ceiling fan with rotating rotor group",
+      "entrypoint": "src/appliances/ceiling-fan/index.ts",
+      "factory": "src/appliances/ceiling-fan/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "geyser",
+      "name": "\ufeff# Wall-Mounted Water Heater",
+      "category": "appliances",
+      "description": "Vertical white capsule geyser with dial, indicator LED, braided hoses, and cord",
+      "entrypoint": "src/appliances/geyser/index.ts",
+      "factory": "src/appliances/geyser/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "refrigerator",
+      "name": "\ufeff# Double-Door Refrigerator",
+      "category": "appliances",
+      "description": "Dark grey metallic refrigerator with handles and surface details",
+      "entrypoint": "src/appliances/refrigerator/index.ts",
+      "factory": "src/appliances/refrigerator/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "washing-machine",
+      "name": "\ufeff# Front-Load Washing Machine",
+      "category": "appliances",
+      "description": "Dark metallic front-load washing machine with tinted door and detergent drawer",
+      "entrypoint": "src/appliances/washing-machine/index.ts",
+      "factory": "src/appliances/washing-machine/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "water-purifier",
+      "name": "\ufeff# RO Water Purifier",
+      "category": "appliances",
+      "description": "Wall-mounted RO water purifier unit",
+      "entrypoint": "src/appliances/water-purifier/index.ts",
+      "factory": "src/appliances/water-purifier/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "terrazzo-floor-tile",
+      "name": "\ufeff# Terrazzo Floor Tile",
+      "category": "architecture",
+      "description": "Thin 1x1m speckled terrazzo floor layer",
+      "entrypoint": "src/architecture/terrazzo-floor-tile/index.ts",
+      "factory": "src/architecture/terrazzo-floor-tile/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "chrome-water-taps",
+      "name": "\ufeff# Chrome Water Taps",
+      "category": "bathroom",
+      "description": "Pair of wall-mounted chrome water taps with handles and escutcheons",
+      "entrypoint": "src/bathroom/chrome-water-taps/index.ts",
+      "factory": "src/bathroom/chrome-water-taps/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "squat-toilet",
+      "name": "\ufeff# Indian Squat Toilet",
+      "category": "bathroom",
+      "description": "Glazed ceramic squat pan with ridged foot rests, sloped basin, and drain",
+      "entrypoint": "src/bathroom/squat-toilet/index.ts",
+      "factory": "src/bathroom/squat-toilet/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "wall-washbasin",
+      "name": "\ufeff# Wall-Mounted Washbasin",
+      "category": "bathroom",
+      "description": "Maroon ceramic wall-mounted washbasin with chrome faucet and drainpipe",
+      "entrypoint": "src/bathroom/wall-washbasin/index.ts",
+      "factory": "src/bathroom/wall-washbasin/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "human-character-rigged",
+      "name": "\ufeff# Rigged Human Character",
+      "category": "characters",
+      "description": "Procedural rigged adult male character with CharacterAnimator",
+      "entrypoint": "src/characters/human-character-rigged/index.ts",
+      "factory": "src/characters/human-character-rigged/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "mirror-shelf",
+      "name": "\ufeff# Arched Wall Mirror & Shelf",
+      "category": "decor",
+      "description": "Green-framed arched wall mirror with small shelf",
+      "entrypoint": "src/decor/mirror-shelf/index.ts",
+      "factory": "src/decor/mirror-shelf/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "wall-clock",
+      "name": "\ufeff# Wall Clock",
+      "category": "decor",
+      "description": "Circular wall-mounted analog clock",
+      "entrypoint": "src/decor/wall-clock/index.ts",
+      "factory": "src/decor/wall-clock/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "crt-tv",
+      "name": "\ufeff# CRT Television",
+      "category": "electronics",
+      "description": "Classic CRT television with bezel and rear housing",
+      "entrypoint": "src/electronics/crt-tv/index.ts",
+      "factory": "src/electronics/crt-tv/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "laptop",
+      "name": "\ufeff# Open Laptop",
+      "category": "electronics",
+      "description": "Open laptop computer with screen and keyboard base",
+      "entrypoint": "src/electronics/laptop/index.ts",
+      "factory": "src/electronics/laptop/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "bed-frame",
+      "name": "\ufeff# Metal Bed Frame",
+      "category": "furniture/beds",
+      "description": "Single metal-framed bed with headboard and footboard",
+      "entrypoint": "src/furniture/beds/bed-frame/index.ts",
+      "factory": "src/furniture/beds/bed-frame/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "dressing-table",
+      "name": "\ufeff# Wooden Dressing Table",
+      "category": "furniture/cabinets",
+      "description": "Wooden dressing table with lower cabinet and mirror frame",
+      "entrypoint": "src/furniture/cabinets/dressing-table/index.ts",
+      "factory": "src/furniture/cabinets/dressing-table/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "metal-cupboard",
+      "name": "\ufeff# Metal Storage Cupboard",
+      "category": "furniture/cabinets",
+      "description": "Tall grey two-door steel almirah cupboard",
+      "entrypoint": "src/furniture/cabinets/metal-cupboard/index.ts",
+      "factory": "src/furniture/cabinets/metal-cupboard/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "wardrobe",
+      "name": "\ufeff# Built-in Turquoise Wardrobe",
+      "category": "furniture/cabinets",
+      "description": "Floor-to-ceiling modular wardrobe with upper storage and wave-panel doors",
+      "entrypoint": "src/furniture/cabinets/wardrobe/index.ts",
+      "factory": "src/furniture/cabinets/wardrobe/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "plastic-chair",
+      "name": "\ufeff# Plastic Armchair",
+      "category": "furniture/chairs",
+      "description": "Molded plastic armchair with vertical backrest slats and tapered legs",
+      "entrypoint": "src/furniture/chairs/plastic-chair/index.ts",
+      "factory": "src/furniture/chairs/plastic-chair/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "metal-rack",
+      "name": "\ufeff# Metal Storage Rack",
+      "category": "furniture/shelves",
+      "description": "Multi-tier black metal storage rack",
+      "entrypoint": "src/furniture/shelves/metal-rack/index.ts",
+      "factory": "src/furniture/shelves/metal-rack/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "coffee-table",
+      "name": "\ufeff# Coffee Table",
+      "category": "furniture/tables",
+      "description": "Low rectangular coffee table",
+      "entrypoint": "src/furniture/tables/coffee-table/index.ts",
+      "factory": "src/furniture/tables/coffee-table/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "laptop-table",
+      "name": "\ufeff# Laptop Side Table",
+      "category": "furniture/tables",
+      "description": "Compact metal-frame laptop side table",
+      "entrypoint": "src/furniture/tables/laptop-table/index.ts",
+      "factory": "src/furniture/tables/laptop-table/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "tv-stand",
+      "name": "\ufeff# TV Stand",
+      "category": "furniture/tables",
+      "description": "Three-tier wooden CRT television stand",
+      "entrypoint": "src/furniture/tables/tv-stand/index.ts",
+      "factory": "src/furniture/tables/tv-stand/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "wooden-desk",
+      "name": "\ufeff# Wooden Computer Desk",
+      "category": "furniture/tables",
+      "description": "Wooden desk with drawer cabinet and keyboard shelf",
+      "entrypoint": "src/furniture/tables/wooden-desk/index.ts",
+      "factory": "src/furniture/tables/wooden-desk/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "gas-stove",
+      "name": "\ufeff# Three-Burner Gas Stove",
+      "category": "kitchen",
+      "description": "Stainless-steel 3-burner gas stove with grates and control knobs",
+      "entrypoint": "src/kitchen/gas-stove/index.ts",
+      "factory": "src/kitchen/gas-stove/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "kitchen-sink",
+      "name": "\ufeff# Kitchen Sink",
+      "category": "kitchen",
+      "description": "Stainless-steel kitchen sink with faucet",
+      "entrypoint": "src/kitchen/kitchen-sink/index.ts",
+      "factory": "src/kitchen/kitchen-sink/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "lpg-cylinder",
+      "name": "\ufeff# LPG Gas Cylinder",
+      "category": "kitchen",
+      "description": "Red domestic LPG gas cylinder with regulator ring",
+      "entrypoint": "src/kitchen/lpg-cylinder/index.ts",
+      "factory": "src/kitchen/lpg-cylinder/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "pressure-cooker",
+      "name": "\ufeff# Pressure Cooker",
+      "category": "kitchen",
+      "description": "Aluminum pressure cooker with lid, whistle, and handles",
+      "entrypoint": "src/kitchen/pressure-cooker/index.ts",
+      "factory": "src/kitchen/pressure-cooker/factory.ts",
+      "dependencies": [
+        "src/_shared/materials.ts"
+      ],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    },
+    {
+      "id": "wall-bulb-light",
+      "name": "\ufeff# Wall Bulb Fixture",
+      "category": "lighting",
+      "description": "Compact wall-mounted bulb holder and emissive bulb",
+      "entrypoint": "src/lighting/wall-bulb-light/index.ts",
+      "factory": "src/lighting/wall-bulb-light/factory.ts",
+      "dependencies": [],
+      "features": [
+        "procedural-geometry",
+        "pbr-materials",
+        "threejs-group"
+      ],
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

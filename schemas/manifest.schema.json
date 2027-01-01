@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://img2threejs.dev/schemas/component.manifest.schema.json",
+  "title": "img2threejs Reusable Component Manifest",
+  "description": "Standard manifest placed alongside a project-local procedural Three.js component for registry discovery and optional submission to img2threejs-components.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "kind",
+    "id",
+    "name",
+    "category",
+    "description",
+    "entrypoint",
+    "factory",
+    "version",
+    "author"
+  ],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "const": "img2threejs.component-manifest"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Unique kebab-case component identifier."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "furniture",
+        "architecture",
+        "appliances",
+        "electronics",
+        "lighting",
+        "bathroom",
+        "kitchen",
+        "decor",
+        "vegetation",
+        "vehicles",
+        "characters",
+        "miscellaneous"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 500
+    },
+    "entrypoint": {
+      "type": "string",
+      "pattern": "^(?!\\.\\./)[A-Za-z0-9_./-]+\\.ts$",
+      "description": "Relative TypeScript entrypoint within the component folder (e.g. index.ts)."
+    },
+    "factory": {
+      "type": "string",
+      "pattern": "^[A-Za-z_$][A-Za-z0-9_$]*$",
+      "description": "Exported TypeScript factory function name returning a THREE.Group or THREE.Object3D."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["github_username"],
+      "properties": {
+        "github_username": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9](?:[a-zA-Z0-9]|-(?=[a-zA-Z0-9])){0,38}$"
+        },
+        "display_name": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "default": []
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64
+      },
+      "default": []
+    },
+    "license": {
+      "type": "string",
+      "enum": ["MIT", "Apache-2.0"],
+      "default": "MIT"
+    },
+    "submit_to_official": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true, platform webhooks treat this component as an opt-in submission candidate for img2threejs-components."
+    }
+  }
+}
